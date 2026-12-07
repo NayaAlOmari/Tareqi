@@ -304,9 +304,7 @@ export default function TareqiHomePage() {
                     <span className="w-7 h-7 rounded-full bg-[#FAF6F0] border border-[#DECDB6] flex items-center justify-center group-hover:bg-[#6D1A2B] group-hover:text-[#FAF6F0] group-hover:-translate-x-1 transition">
                       ←
                     </span>
-                    <span className="w-7 h-7 rounded-full bg-[#FAF6F0] border border-[#DECDB6] flex items-center justify-center group-hover:bg-[#6D1A2B] group-hover:text-[#FAF6F0] group-hover:-translate-x-1 transition">
-                      ←
-                    </span>
+                    
                   </div>
                 </Link>
               ))}
